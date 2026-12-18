@@ -304,7 +304,7 @@ The [`examples`](examples) directory contains complete scripts and notebooks.
 
 If you use KEOSOP in your research, please cite the associated manuscript:
 
-> A. Yachmenev and G. Rauhut, “Automated sum-of-products construction of rovibrational kinetic energy operators in curvilinear coordinates without Taylor expansion, multidimensional fitting, or symbolic algebra” (2026).
+> A. Yachmenev and G. Rauhut, “Automated sum-of-products construction of rovibrational kinetic energy operators in curvilinear coordinates without Taylor expansion, multidimensional fitting, or symbolic algebra” (2026). [arXiv:2612.28955 [physics]](https://arxiv.org/abs/2612.28955)
 
 ```bibtex
 @article{Yachmenev_JCPXXX_2026,
