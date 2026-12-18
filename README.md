@@ -317,9 +317,9 @@ If you use KEOSOP in your research, please cite the associated manuscript:
   url = {},
   DOI = {},
   archiveprefix = {arXiv},
-  eprint = {},
+  eprint = {2612.28955},
   primaryclass = {physics},
-  url = {},
+  url = {https://doi.org/10.48550/arXiv.2612.28955},
 }
 ```
 
